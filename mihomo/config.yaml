@@ -174,9 +174,9 @@ rules:
   - RULE-SET,apple_domain,🍎 苹果服务
   - RULE-SET,apple_ip,🍎 苹果服务
   - RULE-SET,private_tracker,📦 PT服务
+  - RULE-SET,custom_proxy,🚀 默认代理
   - RULE-SET,cn_domain,直连
   - RULE-SET,cn_ip,直连
-  - RULE-SET,custom_proxy,🚀 默认代理
   - RULE-SET,steam,🎮 Steam
   - RULE-SET,ai,🤖 ChatGPT
   - RULE-SET,Twitter_domain,🕊️ Twitter
